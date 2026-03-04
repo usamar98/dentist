@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse Australian dentists and dental clinics. Find clinic details, dentist names, phone numbers, websites, and opening hours across major cities.">
+    <title>Australian Dentist Directory — Find Dental Clinics Near You</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-badge">
+            <span class="dot"></span>
+            Live Data from dentist.com.au
+        </div>
+        <h1>Australian <span class="gradient-text">Dentist Directory</span></h1>
+        <p>Browse dental clinics and practitioners across Australia. Complete details including contact info, specialties, and opening hours.</p>
+
+        <div class="stats-bar" id="statsBar">
+            <div class="stat-item">
+                <div class="stat-number" id="statClinics">—</div>
+                <div class="stat-label">Clinics</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="statDentists">—</div>
+                <div class="stat-label">Dentists</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="statCities">—</div>
+                <div class="stat-label">Cities</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filters -->
+    <div class="controls">
+        <div class="search-wrapper">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Search by clinic or dentist name...">
+            </div>
+            <select class="filter-select" id="cityFilter">
+                <option value="">All Cities</option>
+            </select>
+            <select class="filter-select" id="stateFilter">
+                <option value="">All States</option>
+            </select>
+        </div>
+        <div class="results-info" id="resultsInfo"></div>
+    </div>
+
+    <!-- Cards -->
+    <div class="cards-container">
+        <div class="cards-grid" id="cardsGrid">
+            <div class="loading-state" id="loadingState">
+                <div class="loading-spinner"></div>
+                <p>Loading dentist data...</p>
+            </div>
+        </div>
+        <div class="pagination" id="pagination"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Data scraped from <a href="https://www.dentist.com.au" target="_blank" style="color: var(--accent-blue);">dentist.com.au</a> &middot; For informational purposes only</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

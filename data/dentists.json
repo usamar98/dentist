@@ -1,0 +1,1094 @@
+[
+  {
+    "clinicName": "Paramount Dental Sydney",
+    "phone": "(02) 9131-8078",
+    "address": "185 Elizabeth Street Sydney NSW 2000",
+    "city": "Sydney",
+    "state": "NSW",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Amrinder Oberoi",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Vandy Katyal",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Rutu Gohil",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Isbel Sandoval Herrera",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Mark Atkinson",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr David Graham",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Pia Diaz-Baeza",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Sunday": "08:00 am - 05:00 pm",
+      "Monday": "07:30 am - 08:00 pm",
+      "Tuesday": "07:30 am - 08:00 pm",
+      "Wednesday": "07:30 am - 08:00 pm",
+      "Thursday": "07:30 am - 08:00 pm",
+      "Friday": "07:30 am - 08:00 pm",
+      "Saturday": "08:00 am - 05:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/nsw/sydney/paramount-dental-sydney/A11000298",
+    "scrapedAt": "2026-03-04T12:09:31.030Z"
+  },
+  {
+    "clinicName": "Clear Dental Sydney City",
+    "phone": "(02) 9283-6220",
+    "address": "127 York Street Sydney NSW 2000",
+    "city": "Sydney",
+    "state": "NSW",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Shubha Sarkar",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Joseph Saad",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Peter Ikonomou",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Elva Huang",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Monique Cheung",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Johnson Huang",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "09:00 am - 06:00 pm",
+      "Tuesday": "09:00 am - 06:00 pm",
+      "Wednesday": "09:00 am - 06:00 pm",
+      "Thursday": "09:00 am - 06:00 pm",
+      "Friday": "09:00 am - 06:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/nsw/sydney/clear-dental-sydney-city/A15013224",
+    "scrapedAt": "2026-03-04T12:09:39.008Z"
+  },
+  {
+    "clinicName": "Smile Concepts",
+    "phone": "(02) 9267-7777",
+    "address": "4 307 Pitt Street Sydney NSW 2000",
+    "city": "Sydney",
+    "state": "NSW",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Archi Shah",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Angie Papatheodorakis",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Lina Carrillo",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Manish Shah",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Kinnar Shah",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Irene Yeung",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Kerri Anne Le",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 06:00 pm",
+      "Tuesday": "08:00 am - 06:00 pm",
+      "Wednesday": "08:00 am - 06:00 pm",
+      "Thursday": "08:00 am - 06:00 pm",
+      "Friday": "08:00 am - 06:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/nsw/sydney/smile-concepts/A11004930",
+    "scrapedAt": "2026-03-04T12:09:46.253Z"
+  },
+  {
+    "clinicName": "Horizon Dental",
+    "phone": "(02) 9221-1685",
+    "address": "187 Macquarie Street Sydney NSW 2000",
+    "city": "Sydney",
+    "state": "NSW",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Kenny Wong",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr David Kozor",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Mark Dennes",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 05:00 pm",
+      "Tuesday": "08:00 am - 05:00 pm",
+      "Wednesday": "08:00 am - 07:00 pm",
+      "Thursday": "08:00 am - 05:00 pm",
+      "Friday": "08:00 am - 05:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/nsw/sydney/horizon-dental/A11004988",
+    "scrapedAt": "2026-03-04T12:09:53.677Z"
+  },
+  {
+    "clinicName": "MC Dental Care",
+    "phone": "(02) 9290-1541",
+    "address": "4 235 Clarence Street Sydney NSW 2000",
+    "city": "Sydney",
+    "state": "NSW",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Alice Chuang",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Madeleine Cheah",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:30 am - 05:00 pm",
+      "Tuesday": "08:30 am - 05:00 pm",
+      "Wednesday": "08:30 am - 05:00 pm",
+      "Thursday": "08:30 am - 05:00 pm",
+      "Friday": "08:30 am - 05:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/nsw/sydney/mc-dental-care/A11000194",
+    "scrapedAt": "2026-03-04T12:10:01.006Z"
+  },
+  {
+    "clinicName": "beyondental",
+    "phone": "(02) 9264-2933",
+    "address": "1 60 Park Street Sydney NSW 2000",
+    "city": "Sydney",
+    "state": "NSW",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Josh Wyper",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Nicole Contemplacion",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 06:00 pm",
+      "Tuesday": "08:00 am - 06:00 pm",
+      "Wednesday": "08:00 am - 06:00 pm",
+      "Thursday": "08:00 am - 06:00 pm",
+      "Friday": "08:00 am - 06:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/nsw/sydney/beyondental/A11004706",
+    "scrapedAt": "2026-03-04T12:10:07.766Z"
+  },
+  {
+    "clinicName": "Quay Dental",
+    "phone": "(02) 9241-2038",
+    "address": "10 Bridge Street Sydney NSW 2000",
+    "city": "Sydney",
+    "state": "NSW",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Erica Kim",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Manu Ramini",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr John Rosa Junior",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Elda Tabourian-Hanna",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Alhan Farjo",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 06:00 pm",
+      "Tuesday": "08:00 am - 06:00 pm",
+      "Wednesday": "08:00 am - 06:00 pm",
+      "Thursday": "08:00 am - 06:00 pm",
+      "Friday": "08:00 am - 06:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/nsw/sydney/quay-dental/A11004920",
+    "scrapedAt": "2026-03-04T12:10:15.406Z"
+  },
+  {
+    "clinicName": "The Dentist At 70 Pitt Street",
+    "phone": "(02) 9233-3399",
+    "address": "1 70 Pitt Street Sydney NSW 2000",
+    "city": "Sydney",
+    "state": "NSW",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Simon Briggs",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Nicola Sutton",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Vinaya Sunkersett",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Catrina Carroll",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Catherine-Anne Walsh",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Roya Broojerdi",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Christine Fischer-Stoess",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "07:30 am - 06:30 pm",
+      "Tuesday": "07:30 am - 06:30 pm",
+      "Wednesday": "07:30 am - 06:30 pm",
+      "Thursday": "07:30 am - 06:30 pm",
+      "Friday": "07:30 am - 06:30 pm",
+      "Saturday": "08:00 am - 06:30 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/nsw/sydney/the-dentist-at-70-pitt-street/A11000651",
+    "scrapedAt": "2026-03-04T12:10:23.917Z"
+  },
+  {
+    "clinicName": "City Family Dental Care",
+    "phone": "(03) 9654-4455",
+    "address": "23 12 Collins Street Melbourne VIC 3000",
+    "city": "Melbourne",
+    "state": "VIC",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Tina Doctor",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Vishal Makadia",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:30 am - 05:00 pm",
+      "Tuesday": "08:30 am - 07:00 pm",
+      "Wednesday": "08:30 am - 05:00 pm",
+      "Thursday": "08:30 am - 07:00 pm",
+      "Friday": "08:30 am - 05:00 pm",
+      "Saturday": "09:00 am - 01:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/vic/melbourne/city-family-dental-care/A11003152",
+    "scrapedAt": "2026-03-04T12:10:37.920Z"
+  },
+  {
+    "clinicName": "Dentist On Collins",
+    "phone": "(03) 9662-1505",
+    "address": "9 15 Collins Street Melbourne VIC 3000",
+    "city": "Melbourne",
+    "state": "VIC",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Richard Skinner",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:30 am - 05:30 pm",
+      "Tuesday": "08:30 am - 05:30 pm",
+      "Wednesday": "08:30 am - 05:30 pm",
+      "Thursday": "08:30 am - 05:30 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/vic/melbourne/dentist-on-collins/A11003184",
+    "scrapedAt": "2026-03-04T12:10:45.192Z"
+  },
+  {
+    "clinicName": "Melbourne Dentist",
+    "phone": "(03) 9867-1252",
+    "address": "517 St Kilda Road Melbourne VIC 3004",
+    "city": "Melbourne",
+    "state": "VIC",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr David Treherne",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Ros Phelan",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Stephanie Hateley",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "07:45 am - 04:30 pm",
+      "Tuesday": "07:45 am - 04:30 pm",
+      "Wednesday": "07:45 am - 05:30 pm",
+      "Thursday": "07:45 am - 04:00 pm",
+      "Friday": "07:45 am - 02:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/vic/melbourne/melbourne-dentist/A11001238",
+    "scrapedAt": "2026-03-04T12:10:52.519Z"
+  },
+  {
+    "clinicName": "Art De Dente",
+    "phone": "(03) 9642-8955",
+    "address": "17 190 Queen Street Melbourne VIC 3000",
+    "city": "Melbourne",
+    "state": "VIC",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Mini Ravindran",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Anthony Franzmann",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Damian Park",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Shady Abdelsalam",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Mohamed El Hazek",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Deon Zylberman",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Mrs Sujitha Sivathas",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "07:30 am - 06:00 pm",
+      "Tuesday": "07:30 am - 06:00 pm",
+      "Wednesday": "07:30 am - 06:00 pm",
+      "Thursday": "07:30 am - 06:00 pm",
+      "Friday": "07:30 am - 06:00 pm",
+      "Saturday": "09:00 am - 01:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/vic/melbourne/art-de-dente/A11003422",
+    "scrapedAt": "2026-03-04T12:10:59.309Z"
+  },
+  {
+    "clinicName": "Verve Dental Collins Street",
+    "phone": "(03) 9654-5881",
+    "address": "4 15 Collins Street Melbourne VIC 3000",
+    "city": "Melbourne",
+    "state": "VIC",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Teo Karpyn Kurinna",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Jessica Portuondo Miguel",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Gabriela Rios Gonzalez",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 05:00 pm",
+      "Tuesday": "08:00 am - 05:00 pm",
+      "Wednesday": "08:00 am - 05:00 pm",
+      "Thursday": "08:00 am - 05:00 pm",
+      "Friday": "08:00 am - 01:30 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/vic/melbourne/verve-dental-collins-street/A11003170",
+    "scrapedAt": "2026-03-04T12:11:06.993Z"
+  },
+  {
+    "clinicName": "Excellence in Dentistry",
+    "phone": "(07) 3839-7757",
+    "address": "149 Wickham Terrace Spring Hill QLD 4000",
+    "city": "Spring Hill",
+    "state": "QLD",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Marc Malek",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Christine Cheah",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Sally Farhandi",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Lisa Geer",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Mai Yang",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 06:00 pm",
+      "Tuesday": "07:30 am - 06:00 pm",
+      "Wednesday": "07:30 am - 04:30 pm",
+      "Thursday": "08:00 am - 06:00 pm",
+      "Friday": "07:30 am - 03:30 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/qld/spring-hill/excellence-in-dentistry/A11005440",
+    "scrapedAt": "2026-03-04T12:11:21.462Z"
+  },
+  {
+    "clinicName": "Significant Smiles",
+    "phone": "(07) 3221-0481",
+    "address": "167 Albert Street Brisbane City QLD 4000",
+    "city": "Brisbane City",
+    "state": "QLD",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Zohal Azami",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Laura Clayton",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 05:00 pm",
+      "Tuesday": "08:00 am - 05:00 pm",
+      "Wednesday": "08:00 am - 05:00 pm",
+      "Thursday": "08:00 am - 05:00 pm",
+      "Friday": "08:00 am - 01:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/qld/brisbane-city/significant-smiles/A15013359",
+    "scrapedAt": "2026-03-04T12:11:28.684Z"
+  },
+  {
+    "clinicName": "Dental on Park",
+    "phone": "(07) 3369-8300",
+    "address": "3 12 Park Road Milton QLD 4064",
+    "city": "Milton",
+    "state": "QLD",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Tina Tavakol-Khoda'i",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 05:00 pm",
+      "Tuesday": "08:00 am - 08:00 pm",
+      "Wednesday": "08:00 am - 05:00 pm",
+      "Thursday": "08:00 am - 08:00 pm",
+      "Friday": "08:00 am - 04:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/qld/milton/dental-on-park/A11002343",
+    "scrapedAt": "2026-03-04T12:11:36.058Z"
+  },
+  {
+    "clinicName": "Perth Dental Rooms",
+    "phone": "(08) 9322-5340",
+    "address": "300 Murray Street Perth WA 6000",
+    "city": "Perth",
+    "state": "WA",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr David Hurst",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Thomas Flanagan",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Emma Gregory",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Amela Kulelija",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "09:00 am - 05:30 pm",
+      "Tuesday": "09:00 am - 05:30 pm",
+      "Wednesday": "09:00 am - 06:30 pm",
+      "Thursday": "09:00 am - 05:30 pm",
+      "Friday": "08:30 am - 04:30 pm",
+      "Saturday": "09:00 am - 01:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/wa/perth/perth-dental-rooms/A18014822",
+    "scrapedAt": "2026-03-04T12:11:50.186Z"
+  },
+  {
+    "clinicName": "Aria Dental",
+    "phone": "(08) 9226-2135",
+    "address": "1002 Hay Street Perth WA 6000",
+    "city": "Perth",
+    "state": "WA",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Kate Yap",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Alex Foo",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Silvio Lemut",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Jay Vaddagiri",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Jim McCullagh",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Allan Lum",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Nilesh Jadav",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Joanna Berry",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Daniel Zhang",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Michael Zaninovich",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Tory Ramsay",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Kat Unwin",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Mr Cosimo Petrucci",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Cindy Huynh",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Mr AJ Jarrar",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Mr Adrian Tizzano",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 05:00 pm",
+      "Tuesday": "08:00 am - 05:00 pm",
+      "Wednesday": "08:00 am - 05:00 pm",
+      "Thursday": "08:00 am - 05:00 pm",
+      "Friday": "08:00 am - 05:00 pm",
+      "Saturday": "08:00 am - 04:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/wa/perth/aria-dental/A15013615",
+    "scrapedAt": "2026-03-04T12:11:57.864Z"
+  },
+  {
+    "clinicName": "Dental O So Gentle",
+    "phone": "(08) 6254-3770",
+    "address": "168 St Georges Terrace Perth WA 6000",
+    "city": "Perth",
+    "state": "WA",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Rohan Jagota",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Priya Shah",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Jeffrey Broude",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Trang Nguyen",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Taylor Wright",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Lucy Choi",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:30 am - 05:00 pm",
+      "Tuesday": "08:30 am - 05:00 pm",
+      "Wednesday": "08:30 am - 05:00 pm",
+      "Thursday": "08:30 am - 05:00 pm",
+      "Friday": "09:30 am - 02:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/wa/perth/dental-o-so-gentle/A11001440",
+    "scrapedAt": "2026-03-04T12:12:04.957Z"
+  },
+  {
+    "clinicName": "Smiles Are Us",
+    "phone": "(08) 8231-9297",
+    "address": "7 28 Grenfell Street Adelaide SA 5000",
+    "city": "Adelaide",
+    "state": "SA",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Dorothy Sawczuk",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr David Craddock",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Nicole Baulderstone",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:30 am - 05:30 pm",
+      "Tuesday": "09:30 am - 06:30 pm",
+      "Wednesday": "08:30 am - 05:30 pm",
+      "Thursday": "08:30 am - 05:30 pm",
+      "Friday": "08:30 am - 05:30 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/sa/adelaide/smiles-are-us/A14012286",
+    "scrapedAt": "2026-03-04T12:12:20.118Z"
+  },
+  {
+    "clinicName": "Adelaide Dental Care",
+    "phone": "(08) 8212-5976",
+    "address": "45 Grenfell Street Adelaide SA 5000",
+    "city": "Adelaide",
+    "state": "SA",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Berly Lo",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Yuichiro Tomo",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Jonathan Leach",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Greg Hyde",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 05:00 pm",
+      "Tuesday": "08:00 am - 06:00 pm",
+      "Wednesday": "08:00 am - 05:30 pm",
+      "Thursday": "08:00 am - 05:00 pm",
+      "Friday": "08:00 am - 05:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/sa/adelaide/adelaide-dental-care/A11001300",
+    "scrapedAt": "2026-03-04T12:12:27.371Z"
+  },
+  {
+    "clinicName": "Hyde Park Dental",
+    "phone": "(08) 8272-4855",
+    "address": "84A King William Road Goodwood SA 5034",
+    "city": "Goodwood",
+    "state": "SA",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Daniel Mulvihill",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Nicholas Lucas",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Cherry Sandhu",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:30 am - 05:30 pm",
+      "Tuesday": "08:30 am - 05:30 pm",
+      "Wednesday": "08:30 am - 05:30 pm",
+      "Thursday": "08:30 am - 07:30 pm",
+      "Friday": "08:30 am - 04:30 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/sa/goodwood/hyde-park-dental/A11000398",
+    "scrapedAt": "2026-03-04T12:12:34.600Z"
+  },
+  {
+    "clinicName": "Denison Dental",
+    "phone": "(03) 6229-4122",
+    "address": "34 Channel Highway Kingston TAS 7050",
+    "city": "Kingston",
+    "state": "TAS",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Kevin Cripwell",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Martin Viviers",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Neil Haldar",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Megan Perkins",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 05:00 pm",
+      "Tuesday": "08:00 am - 05:00 pm",
+      "Wednesday": "08:00 am - 05:00 pm",
+      "Thursday": "08:00 am - 05:00 pm",
+      "Friday": "08:00 am - 01:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/tas/kingston/denison-dental/A11000185",
+    "scrapedAt": "2026-03-04T12:12:48.183Z"
+  },
+  {
+    "clinicName": "Kingston Beach Dental",
+    "phone": "(03) 6229-6775",
+    "address": "455 Nem South Heas Road DOUBLE BBAY NSW2027",
+    "city": "Kingston",
+    "state": "TAS",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Emma Grubb",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Justin Huang",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Martyn Sweet",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Ram Pandey",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Jade Cusack",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 05:30 pm",
+      "Tuesday": "08:00 am - 05:30 pm",
+      "Wednesday": "08:00 am - 05:30 pm",
+      "Thursday": "08:00 am - 05:30 pm",
+      "Friday": "08:00 am - 05:30 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/tas/kingston/kingston-beach-dental/A11001186",
+    "scrapedAt": "2026-03-04T12:12:54.984Z"
+  },
+  {
+    "clinicName": "Your Dentist Darwin",
+    "phone": "(08) 8928-0060",
+    "address": "7c Gsell Street Casuarina NT 0810",
+    "city": "Casuarina",
+    "state": "NT",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Rumana Masum",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "09:00 am - 05:00 pm",
+      "Tuesday": "09:00 am - 08:00 pm",
+      "Wednesday": "09:00 am - 05:00 pm",
+      "Thursday": "09:00 am - 08:00 pm",
+      "Friday": "09:00 am - 05:00 pm",
+      "Saturday": "09:00 am - 01:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/nt/casuarina/your-dentist-darwin/A20016351",
+    "scrapedAt": "2026-03-04T12:13:09.931Z"
+  },
+  {
+    "clinicName": "Integrated Dental Canberra",
+    "phone": "(02) 6249-8551",
+    "address": "5 16 Moore Street Canberra ACT 2601",
+    "city": "Canberra",
+    "state": "ACT",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Henriette Macri-Etienne",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Gavin Sidhu",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Jade Yuan",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Shri Gupta",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 05:00 pm",
+      "Tuesday": "08:00 am - 09:00 pm",
+      "Wednesday": "08:00 am - 05:30 pm",
+      "Thursday": "08:00 am - 05:00 pm",
+      "Friday": "08:00 am - 06:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/act/canberra/integrated-dental-canberra/A14011915",
+    "scrapedAt": "2026-03-04T12:13:25.235Z"
+  },
+  {
+    "clinicName": "Yarralumla Dental Care",
+    "phone": "(02) 6102-4257",
+    "address": "1 18 Bentham Street Yarralumla ACT 2600",
+    "city": "Yarralumla",
+    "state": "ACT",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Vidhi Patel",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Natasha Pajnigara",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:30 am - 05:00 pm",
+      "Tuesday": "08:30 am - 05:00 pm",
+      "Wednesday": "08:30 am - 05:00 pm",
+      "Thursday": "08:30 am - 05:00 pm",
+      "Friday": "08:30 am - 05:00 pm",
+      "Saturday": "09:00 am - 01:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/act/yarralumla/yarralumla-dental-care/A25020164",
+    "scrapedAt": "2026-03-04T12:13:28.100Z"
+  },
+  {
+    "clinicName": "A1 Dental Care",
+    "phone": "(02) 6251-9991",
+    "address": "5F 21 Benjamin Way Belconnen ACT 2617",
+    "city": "Barton",
+    "state": "ACT",
+    "website": "",
+    "email": "",
+    "bookingUrl": "",
+    "dentists": [
+      {
+        "name": "Dr Shethal Premrajh",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Michael Barin",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Taban Napaki",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Tristan Ollis",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Mustafa Mahar",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Arash Mohseni",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Mohamed Elfar",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Dr Shareif Elhoufy",
+        "specialty": "General Dentist"
+      },
+      {
+        "name": "Ms Dali Manojlovic",
+        "specialty": "General Dentist"
+      }
+    ],
+    "openingHours": {
+      "Monday": "08:00 am - 05:00 pm",
+      "Tuesday": "08:00 am - 05:00 pm",
+      "Wednesday": "08:00 am - 05:00 pm",
+      "Thursday": "08:00 am - 05:00 pm",
+      "Friday": "08:00 am - 05:00 pm"
+    },
+    "detailUrl": "https://www.dentist.com.au/dentist-detail/act/barton/a1-dental-care/A13011590",
+    "scrapedAt": "2026-03-04T12:13:35.587Z"
+  }
+]
